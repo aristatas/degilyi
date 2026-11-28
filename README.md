@@ -17,6 +17,6 @@ npm run dev
 
 **Settings → Pages → Build and deployment → Source**가 **GitHub Actions**로 설정된 저장소에서는 `main`에 푸시할 때마다 사이트가 자동으로 빌드되고 배포됩니다. 진행 상태는 **Actions → Deploy to GitHub Pages**에서 확인할 수 있으며, 필요하면 **Run workflow**로 다시 실행할 수 있습니다.
 
-배포가 성공하면 [GitHub Pages 사이트](https://subinjunpark.github.io/degilyi/)에서 확인할 수 있습니다.
+배포가 성공하면 [GitHub Pages 사이트](https://aristatas.github.io/degilyi/)에서 확인할 수 있습니다.
 
 `vite.config.js`의 `base`는 저장소 이름에 맞춘 `/degilyi/`입니다. 상품 상세 주소는 `#product/상품-ID` 형식을 사용하므로 상세 주소를 직접 열거나 새로고침해도 작동합니다.
