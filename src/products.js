@@ -14,8 +14,17 @@ export const products = [
     format: '전화 통화 · 30분',
     price: 4900,
     image: consultingImage,
+    detailTitle: '신청 방법',
+    details: [
+      '카카오톡 1:1 오픈채팅으로 연락해 가능한 통화 시간을 함께 정해요.',
+      '시간이 정해지면 채팅에서 4,900원 계좌이체 방법을 안내해 드려요.',
+      '입금 확인 후 예약이 확정돼요. 정해진 시간에 30분간 전화로 이야기합니다.',
+    ],
     sample: false,
-    action: null,
+    action: {
+      label: '오픈채팅으로 신청하기',
+      url: 'https://open.kakao.com/o/sY8i9Z2e',
+    },
   },
   {
     id: 'data-analysis-basics',
