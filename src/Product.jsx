@@ -54,6 +54,11 @@ export function ProductDialog({ product, onRequestClose, onClose }) {
 
   const type = product && productTypes[product.type];
   const action = product && !product.sample && product.action;
+  const actionLink = action && (
+    <a className="button primary detail-action" href={action.url}>
+      {action.label || type.actionLabel}
+    </a>
+  );
 
   return (
     <dialog
@@ -82,6 +87,7 @@ export function ProductDialog({ product, onRequestClose, onClose }) {
               <span className="detail-format">{product.format}</span>
               <strong>{priceLabel(product.price)}</strong>
             </div>
+            {actionLink}
             {product.detailSections?.map(({ title, items }) => (
               <section key={title}>
                 <h3>{title}</h3>
@@ -90,11 +96,7 @@ export function ProductDialog({ product, onRequestClose, onClose }) {
                 </ul>
               </section>
             ))}
-            {action ? (
-              <a className="button primary detail-action" href={action.url}>
-                {action.label || type.actionLabel}
-              </a>
-            ) : (
+            {actionLink || (
               <p className="detail-note">
                 {product.sample ? '예시 상품입니다. 가격과 내용은 실제 판매 상품이 정해지면 업데이트됩니다.' : '판매 준비 중입니다.'}
               </p>
