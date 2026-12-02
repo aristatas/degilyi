@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { matchingProducts, productFromHash, productTypes, readFilters, topics, writeFilters } from './catalog.js';
 import { ProductCard, ProductDialog } from './Product.jsx';
-import suggestionImage from './assets/consulting.jpg';
+import suggestionImage from './assets/suggestions.jpg';
 
 function CatalogControls({ filters, searchRef, onChange }) {
   return (
@@ -154,11 +154,11 @@ export default function App() {
             <p role="status">상품 {visibleProducts.length}개</p>
           </div>
           <section className="suggestion" id="suggestions" aria-labelledby="suggestion-title">
-            <img className="suggestion-art" src={suggestionImage} alt="" width="836" height="470" loading="lazy" />
+            <img className="suggestion-art" src={suggestionImage} alt="" width="680" height="383" loading="lazy" />
             <div className="suggestion-copy">
               <h2 id="suggestion-title">이런 상품도 만들어 주세요</h2>
               <p>배우고 싶은 주제나 있으면 좋겠다고 생각한 자료를 데길이에게 알려주세요.</p>
-              <p className="suggestion-examples">예를 들면 ‘미국 온라인 대학원 지원 체크리스트’나 ‘문과생을 위한 SQL 원데이 클래스’처럼요.</p>
+              <p className="suggestion-examples">예를 들면 ‘미국 온라인 대학원 과정 비교표’나 ‘AI로 컨설팅 스타일 슬라이드 만들기’처럼요.</p>
             </div>
             <a className="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfc-CNnIQEXHQHZrYR6IHeczES0gRhuAllGlB1FnwR-9hf_tw/viewform">
               상품 아이디어 보내기
