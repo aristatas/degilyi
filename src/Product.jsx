@@ -82,14 +82,14 @@ export function ProductDialog({ product, onRequestClose, onClose }) {
               <span className="detail-format">{product.format}</span>
               <strong>{priceLabel(product.price)}</strong>
             </div>
-            {product.details?.length > 0 && (
-              <>
-                <h3>{product.detailTitle}</h3>
+            {product.detailSections?.map(({ title, items }) => (
+              <section key={title}>
+                <h3>{title}</h3>
                 <ul className="detail-list">
-                  {product.details.map(detail => <li key={detail}>{detail}</li>)}
+                  {items.map(item => <li key={item}>{item}</li>)}
                 </ul>
-              </>
-            )}
+              </section>
+            ))}
             {action ? (
               <a className="button primary detail-action" href={action.url}>
                 {action.label || type.actionLabel}
