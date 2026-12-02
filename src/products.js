@@ -1,6 +1,3 @@
-import videoImage from './assets/video.jpg';
-import workshopImage from './assets/workshop.jpg';
-import ebookImage from './assets/ebook.jpg';
 import consultingImage from './assets/consulting.jpg';
 
 export const products = [
@@ -25,53 +22,5 @@ export const products = [
       label: '오픈채팅으로 신청하기',
       url: 'https://open.kakao.com/o/sRXLGHZi',
     },
-  },
-  {
-    id: 'data-analysis-basics',
-    previousId: 'experience-to-product',
-    type: 'video',
-    topics: ['analysis'],
-    title: '데이터 분석 첫걸음',
-    summary: '예제 데이터를 정리하고, 첫 분석 질문에 답하는 과정을 따라가 봅니다.',
-    description: '데이터를 열기 전에 분석 질문을 정하고, 예제 데이터를 정리한 뒤 간단한 지표를 계산합니다. 숫자에서 찾은 내용을 한 문단으로 설명해 보는 입문 강의입니다.',
-    format: '녹화 강의 · 90분',
-    price: 49000,
-    image: videoImage,
-    detailTitle: '강의에서 다루는 내용',
-    details: ['분석 질문과 필요한 데이터 정하기', '누락값과 중복을 확인하고 표 정리하기', '핵심 지표를 계산하고 결과 설명하기'],
-    sample: true,
-    action: null,
-  },
-  {
-    id: 'sql-workshop',
-    previousId: 'first-product-workshop',
-    type: 'workshop',
-    topics: ['analysis', 'sql'],
-    title: 'SQL로 데이터 분석하기',
-    summary: '실시간으로 쿼리를 작성하며 매출 데이터에서 필요한 숫자를 뽑아 봅니다.',
-    description: '주문 데이터를 바탕으로 기간별 매출과 상품별 판매량을 계산합니다. 쿼리를 단계별로 작성하고 막히는 부분은 수업 중에 질문할 수 있어요.',
-    format: '온라인 라이브 · 2시간',
-    price: 69000,
-    image: workshopImage,
-    detailTitle: '클래스에서 완성할 것',
-    details: ['조건에 맞는 주문만 골라내기', '기간과 상품에 따라 매출을 집계하기', '실무 질문에 답하는 쿼리 완성하기'],
-    sample: true,
-    action: null,
-  },
-  {
-    id: 'data-visualization-notes',
-    previousId: 'planning-notebook',
-    type: 'ebook',
-    topics: ['visualization'],
-    title: '데이터 시각화 실전 노트',
-    summary: '비교, 변화, 분포에 맞는 차트를 고르고 메시지를 다듬는 PDF 가이드.',
-    description: '보여주고 싶은 내용이 무엇인지 먼저 정한 뒤, 그에 맞는 차트를 고릅니다. 예제와 체크리스트를 보며 실무 보고서에 바로 적용할 수 있어요.',
-    format: 'PDF',
-    price: 24000,
-    image: ebookImage,
-    detailTitle: '전자책 목차',
-    details: ['비교, 변화, 분포에 맞는 차트 고르기', '색, 눈금, 라벨로 중요한 정보 강조하기', '보고서를 공유하기 전 점검할 항목'],
-    sample: true,
-    action: null,
   },
 ];

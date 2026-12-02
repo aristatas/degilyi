@@ -9,8 +9,6 @@ export const productTypes = {
 
 export const topics = {
   analysis: '데이터 분석',
-  sql: 'SQL',
-  visualization: '데이터 시각화',
 };
 
 const detailPrefix = '#product/';
