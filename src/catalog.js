@@ -11,7 +11,6 @@ export const topics = {
   analysis: '데이터 분석',
   sql: 'SQL',
   visualization: '데이터 시각화',
-  portfolio: '포트폴리오',
 };
 
 const detailPrefix = '#product/';
