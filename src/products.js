@@ -5,6 +5,19 @@ import consultingImage from './assets/consulting.jpg';
 
 export const products = [
   {
+    id: 'us-online-data-science-coffee-chat',
+    type: 'consulting',
+    topics: ['analysis'],
+    title: '온라인 데이터 사이언스 미국 대학원 커피챗',
+    summary: '미국 대학원의 온라인 데이터 사이언스 과정에 대해 이야기하는 1:1 커피챗입니다.',
+    description: '미국 대학원의 온라인 데이터 사이언스 과정에 관해 궁금한 점을 전화로 이야기해요. 통화는 30분 동안 진행합니다.',
+    format: '전화 통화 · 30분',
+    price: 4900,
+    image: consultingImage,
+    sample: false,
+    action: null,
+  },
+  {
     id: 'data-analysis-basics',
     previousId: 'experience-to-product',
     type: 'video',

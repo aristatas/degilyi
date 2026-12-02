@@ -13,6 +13,7 @@ export function ProductCard({ product, onOpen }) {
         <div className="product-meta">
           <span className="product-type">{productTypes[product.type].label}</span>
           <span className="product-format">{product.format}</span>
+          {product.sample && <span>예시 상품</span>}
         </div>
         <div className="product-bottom">
           <strong className="product-price">{priceLabel(product.price)}</strong>
@@ -81,10 +82,14 @@ export function ProductDialog({ product, onRequestClose, onClose }) {
               <span className="detail-format">{product.format}</span>
               <strong>{priceLabel(product.price)}</strong>
             </div>
-            <h3>{product.detailTitle}</h3>
-            <ul className="detail-list">
-              {product.details.map(detail => <li key={detail}>{detail}</li>)}
-            </ul>
+            {product.details?.length > 0 && (
+              <>
+                <h3>{product.detailTitle}</h3>
+                <ul className="detail-list">
+                  {product.details.map(detail => <li key={detail}>{detail}</li>)}
+                </ul>
+              </>
+            )}
             {action ? (
               <a className="button primary detail-action" href={action.url}>
                 {action.label || type.actionLabel}

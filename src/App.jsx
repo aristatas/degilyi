@@ -151,7 +151,6 @@ export default function App() {
           </div>
           <div className="catalog-summary">
             <p role="status">상품 {visibleProducts.length}개</p>
-            {visibleProducts.some(product => product.sample) && <p>상품명과 가격은 예시입니다.</p>}
           </div>
         </section>
       </main>
