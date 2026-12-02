@@ -23,7 +23,7 @@ export const products = [
     sample: false,
     action: {
       label: '오픈채팅으로 신청하기',
-      url: 'https://open.kakao.com/o/sY8i9Z2e',
+      url: 'https://open.kakao.com/o/sRXLGHZi',
     },
   },
   {
