@@ -39,16 +39,16 @@ export const products = [
       {
         title: '신청 방법',
         items: [
-          '카카오톡 1:1 오픈채팅으로 연락해 가능한 통화 시간을 함께 정해요.',
-          '시간이 정해지면 채팅에서 14,900원 계좌이체 방법을 안내해 드려요.',
+          'Google 폼에 이름, 이메일, 통화 가능한 시간대를 적어 제출해 주세요.',
+          '이메일로 통화 시간을 조율하고 14,900원 계좌이체 방법을 안내해 드려요.',
           '입금 확인 후 예약이 확정돼요. 정해진 시간에 30분간 전화로 이야기합니다.',
         ],
       },
     ],
     sample: false,
     action: {
-      label: '오픈채팅으로 신청하기',
-      url: 'https://open.kakao.com/o/sRXLGHZi',
+      label: 'Google 폼으로 신청하기',
+      url: 'https://docs.google.com/forms/d/e/1FAIpQLSdmGMfQeTX2jqcfENNhuklqDpmVuz1Oz4VY-vc18LNJlL9KQw/viewform',
     },
   },
 ];
