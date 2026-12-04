@@ -9,7 +9,7 @@ export const products = [
     summary: '미국 대학원의 온라인 데이터 사이언스 과정에 대해 이야기하는 1:1 커피챗입니다.',
     description: '문과 출신 Georgia Tech Analytics 석사 재학생과 지원 준비부터 실제 수업 경험까지 30분 동안 이야기해요.',
     format: '전화 통화 · 30분',
-    price: 5900,
+    price: 14900,
     image: consultingImage,
     detailSections: [
       {
@@ -40,7 +40,7 @@ export const products = [
         title: '신청 방법',
         items: [
           '카카오톡 1:1 오픈채팅으로 연락해 가능한 통화 시간을 함께 정해요.',
-          '시간이 정해지면 채팅에서 5,900원 계좌이체 방법을 안내해 드려요.',
+          '시간이 정해지면 채팅에서 14,900원 계좌이체 방법을 안내해 드려요.',
           '입금 확인 후 예약이 확정돼요. 정해진 시간에 30분간 전화로 이야기합니다.',
         ],
       },
